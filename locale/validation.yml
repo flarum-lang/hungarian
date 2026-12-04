@@ -53,6 +53,8 @@ validation:
   exists: 'A kiválasztott :attribute érvénytelen.'
   extensions: 'A(z) :attribute mezőnek a következő kiterjesztések egyikét kell tartalmaznia: :values.'
   file: 'A(z) :attribute mezőnek fájlnak kell lennie.'
+  file_too_large: 'A(z) :attribute túl nagy.'
+  file_upload_failed: 'A(z) :attribute feltöltése sikertelen.'
   filled: 'A(z) :attribute megadása kötelező.'
   gt:
     array: 'A(z) :attribute mezőnek több mint :value eleműnek kell lennie.'
