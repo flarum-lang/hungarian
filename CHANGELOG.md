@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+3.0.10 (2026-12-12)
+-------------------
+
+**General changes**:
+
+* Updated validation translations (2 added).
+
+
+All changes: [3.0.9...3.0.10](https://github.com/flarum-lang/hungarian/compare/3.0.9...3.0.10).
+
+
 3.0.9 (2026-12-02)
 ------------------
 
