@@ -32,7 +32,7 @@
 			"title": "Hungarian",
 			"category": "language",
 			"icon": {
-				"image": "hu.svg",
+				"image": "icon.svg",
 				"backgroundSize": "cover",
 				"backgroundPosition": "center"
 			}
