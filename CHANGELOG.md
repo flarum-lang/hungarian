@@ -2,6 +2,22 @@ CHANGELOG
 =========
 
 
+3.0.11 (2026-12-23)
+-------------------
+
+**Added support for new extensions**:
+
+* [`datlechin/flarum-oauth-envato`](https://github.com/datlechin/flarum-oauth-envato) (50% complete)
+* [`datlechin/flarum-oauth-spotify`](https://github.com/datlechin/flarum-oauth-spotify) (50% complete)
+* [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (100% complete)
+* [`ianm/oauth-amazon`](https://github.com/imorland/flarum-ext-oauth-amazon) (100% complete)
+* [`ianm/oauth-twitch`](https://github.com/imorland/flarum-ext-oauth-twitch) (100% complete)
+* [`kbexit/auto-verify`](https://linkrobins.com/Karl/flarum-auto-verify.git) (50% complete)
+
+
+All changes: [3.0.10...3.0.11](https://github.com/flarum-lang/hungarian/compare/3.0.10...3.0.11).
+
+
 3.0.10 (2026-12-12)
 -------------------
 
