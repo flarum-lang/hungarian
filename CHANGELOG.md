@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+3.0.12 (XXXX-XX-XX)
+-------------------
+
+**Added support for new extensions**:
+
+* [`huseyinfiliz/sort-changer`](https://github.com/huseyinfiliz/sort-changer) (6% complete)
+
+
+All changes: [3.0.11...3.0.12](https://github.com/flarum-lang/hungarian/compare/3.0.11...3.0.12).
+
+
 3.0.11 (2026-12-23)
 -------------------
 
